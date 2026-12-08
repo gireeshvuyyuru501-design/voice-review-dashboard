@@ -3,7 +3,7 @@
 A full-stack portfolio dashboard inspired by the Loan Payment Voice Agent. It reproduces pending-payment and ledger-timeout scenarios with synthetic fixtures and runs independently of the original voice backend. Audio playback uses browser text-to-speech.
 
 **GitHub:** [voice-review-dashboard](https://github.com/gireeshvuyyuru501-design/voice-review-dashboard)
-**Live demo:** Pending Vercel deployment and dedicated demo Postgres connection.
+**Live demo:** [Voice Review Desk on Vercel](https://voice-review-dashboard.vercel.app). The live app retained an escalation decision and its timestamp after reload using Neon Postgres.
 
 ## Screenshots
 
